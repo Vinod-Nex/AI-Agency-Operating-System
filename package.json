@@ -2,6 +2,13 @@
   "name": "ai-agency-operating-system",
   "version": "0.1.0",
   "private": true,
+  "description": "Enterprise AI Agency Operating System (AgencyOS) for AI proposals, SOWs, contracts, invoicing, Jira sprints, and client CRM.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Vinod-Nex/AI-Agency-Operating-System.git"
+  },
+  "homepage": "https://github.com/Vinod-Nex/AI-Agency-Operating-System#readme",
   "scripts": {
     "dev": "next dev",
     "build": "next build",
